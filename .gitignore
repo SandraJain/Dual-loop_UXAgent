@@ -141,4 +141,46 @@ temp_run
 old_data
 *.zip
 
+*.mp4 
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# Runs / outputs
+runs/
+outputs/
+screenshots/
+videos/
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
 *.mp4
+*.zip
+*.tar
+*.pt
+*.pth
+*.ckpt
+
+# Environment
+.env
